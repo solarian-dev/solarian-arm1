@@ -34,6 +34,7 @@ solarian_arm1 = [
     "assets/arm1.xml",
     "assets/arm1_description/config.yaml",
     "assets/arm1_description/meshes/*.stl",
+    "agent/*.md",
 ]
 
 [project.entry-points."solarian.modules"]
